@@ -635,6 +635,7 @@ See [LICENSE](LICENSE) file for details.
 - EJBCA Community Edition: https://www.ejbca.org/
 - Nitrokey HSM: https://www.nitrokey.com/
 - OpenSC Project: https://github.com/OpenSC/OpenSC
+- Claude 4.5 Sonnet was used as an AI assistant
 
 ## Support
 
